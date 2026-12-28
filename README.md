@@ -17,9 +17,9 @@ Selected tools, integrations, and software releases. Some repositories provide s
 
 | Project | What it does | Platform | Category | Updated |
 |---|---|---|---|---|
+| **[secure-webapp-skill](https://github.com/hov172/secure-webapp-skill)** | Claude/Codex/Gemini skill that applies OWASP-grounded security guidance while building, reviewing, or hardening web applications. | Python | Security | Dec 28, 2026 |
 | **[DisplayHelp](https://github.com/hov172/DisplayHelp)** | macOS menu bar utility that remembers room-specific display setups, restores mirror/extend configurations, and helps troubleshoot projectors, TVs, and external monitors. | macOS | Endpoint Management | Dec 22, 2026 |
 | **[homebrew-displayhelp](https://github.com/hov172/homebrew-displayhelp)** | Homebrew tap that installs the signed and notarized DisplayHelp package into /Applications. | Ruby | Deployment | Dec 22, 2026 |
-| **[secure-webapp-skill](https://github.com/hov172/secure-webapp-skill)** | Claude/Codex/Gemini skill that applies OWASP-grounded security guidance while building, reviewing, or hardening web applications. | Python | Security | Dec 21, 2026 |
 | **[ITAM-DEX-MCP](https://github.com/hov172/ITAM-DEX-MCP)** | ITAM is an MCP (Model Context Protocol) server for TeamDynamix ITAM/DEX. Every ITAM/DEX operation is a tool, so Claude Desktop, Claude Code or any MCP client can look up computers, users, software, licenses, purchases and saved reports using natural language, and (when you allow it) change them. | JavaScript | AI & Automation | Dec 21, 2026 |
 | **[SimpleMDM-MCP](https://github.com/hov172/SimpleMDM-MCP)** | MCP server connecting SimpleMDM to AI assistants for natural-language fleet audits, inventory queries, reporting, and optional guarded device actions. | TypeScript / Node.js | AI & Automation | Dec 21, 2026 |
 | **[Report-SimpleMDM](https://github.com/hov172/Report-SimpleMDM)** | Native SimpleMDM client for macOS, iOS, iPadOS, and visionOS featuring fleet dashboards, bulk device operations, and an API explorer. | macOS / iOS / iPadOS / visionOS | Endpoint Management | Dec 9, 2026 |
